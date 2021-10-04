@@ -4,7 +4,7 @@ This project will be based off of the website [MapMyRun](https://www.mapmyrun.co
 
 MapYourRun, a [MapMyRun](https://www.mapmyrun.com/) clone, is a website that allows users to create routes for their runs and also interact with other users as well. Users can 'friend' each other, and comment on each other's runs.
 
-## [MVP Feature List]()
+## [MVP Feature List]
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories and Acceptance Criteria]()
