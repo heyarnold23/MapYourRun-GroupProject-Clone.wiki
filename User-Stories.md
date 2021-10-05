@@ -9,6 +9,7 @@
         * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Log In
+
 * As a registered user, I want to be able to log in the website via a log-in form.
     * When I am on the /login page:
         * I would like to be able to enter my username and password
@@ -20,17 +21,16 @@
 ## Log Out
 * As a logged in user, I want to be able to log out of the website via a log-out button.
     * The log-out button should be on the nav bar on every page except for when you are not a logged in user.
-    * When I log out I should be redirected to the homepage
+    * When you log out should be redirected to the homepage
 
 ## Comments
 * As a logged in user:
     * Should be able: 
-        * View comments
-        * Add comments to Questions / Answers
-        * Upvote / Downvote Comments
+        * View comments on runs
+        * Add comments to runs
 * As a logged out user: 
     * Should be able:
-        * View comments
+        * View comments on runs
 
 ## Bonus Search 
 * As a logged in user OR logged out user: 
