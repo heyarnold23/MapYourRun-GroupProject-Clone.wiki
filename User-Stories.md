@@ -36,9 +36,7 @@
 * As a logged in user OR logged out user: 
     * Should be able:
         * View search bar
-        * Make a search request:
-            * The request should redirect me to a new page 
-            * The page should have a list of search results ordered by relevancy > upvotes > search order
-            * If no results are found, let me know
+        * Make a search request for a user:
+            * The request should redirect me to a users profile page and show his/her runs
 
             
