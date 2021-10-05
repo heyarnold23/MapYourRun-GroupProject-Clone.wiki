@@ -34,33 +34,33 @@
 
 ## Runs 
 * As a logged in user:
-	*I should be able to 
-		*view runs
-		*search for user’s runs
-		*view forms to add runs
-		*post a new run, edit my own run, delete my own run
+    *I should be able to 
+	*view runs
+	*search for user’s runs
+	*view forms to add runs
+	*post a new run, edit my own run, delete my own run
 	
 *As a logged out user:
-	* I should be able
-		* View runs
-		* Search for user’s runs
-	*I should not be able to
-		* Add, edit or remove runs
-		* View forms to add runs
+    * I should be able
+	* View runs
+	* Search for user’s runs
+    *I should not be able to
+	* Add, edit or remove runs
+	* View forms to add runs
 
 	
 
 ##Friends
 * As a logged in user:
- 	* Should be able to: 
-		* Add users as friends
-		* View who my friends are
-		* Delete friends
+    * Should be able to: 
+	* Add users as friends
+	* View who my friends are
+	* Delete friends
 * As a logged out user:
-* Should be able to: 
+    * Should be able to: 
 	* View user’s friends
 
 ##Dashboard
 * As a logged in user:
- 	* Should be able to: 
-		* View my completed runs
+    * Should be able to: 
+	* View my completed runs
