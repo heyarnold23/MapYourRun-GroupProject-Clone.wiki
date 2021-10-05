@@ -50,7 +50,7 @@
 
 	
 
-#Friends
+##Friends
 * As a logged in user:
  	* Should be able to: 
 		* Add users as friends
@@ -60,7 +60,7 @@
 * Should be able to: 
 	* View user’s friends
 
-#Dashboard
+##Dashboard
 * As a logged in user:
  	* Should be able to: 
 		* View my completed runs
