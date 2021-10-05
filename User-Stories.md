@@ -40,11 +40,11 @@
 	*view forms to add runs
 	*post a new run, edit my own run, delete my own run
 	
-*As a logged out user:
+* As a logged out user:
     * I should be able
 	* View runs
 	* Search for user’s runs
-    *I should not be able to
+    * I should not be able to
 	* Add, edit or remove runs
 	* View forms to add runs
 
