@@ -10,5 +10,5 @@ List of features needed for the minimum viable product, MVP
 ## [User Stories and Acceptance Criteria](https://github.com/heyarnold23/MapYourRun-GroupProject-Clone/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema]
+## [Database Schema](https://github.com/heyarnold23/MapYourRun-GroupProject-Clone/wiki/Database-Schema)
 Schema of the PostgresQL database
