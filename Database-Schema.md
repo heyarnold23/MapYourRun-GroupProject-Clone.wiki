@@ -11,7 +11,7 @@
 |  updated_at | timestamp      | not null    |
 * userName `unique:true`
 * Email `unique: true`
-* One to many relationship with friends
+* many to many relationship with friends
 ## 
 
 ## `runs`
@@ -56,5 +56,5 @@
 | ------------- |:-------------:| -----|
 | userOneId      | integer | not null |
 | userTwoId      | integer | not null |
-* Many to one relationship with runners
+* Many to many relationship with runners
 ## 
