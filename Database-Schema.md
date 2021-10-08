@@ -6,6 +6,9 @@
 | id      | integer | not null, primary key |
 |   userName    | String      | not null, unique  |
 | email | String      | not null, unique    |
+| weight | integer      | not null    |
+| height | String      | not null    |
+| age | integer      | not null    |
 | hashedPassword | String      | not null    |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
@@ -47,7 +50,7 @@
 | id      | integer | not null, primary key |
 |   body    | String      | not null  |
 | runId | integer      | not null   |
-| authorId(Or runnerId?) | int      | not null    |
+| authorId | int      | not null    |
 ## 
 
 ## `friends`
@@ -56,5 +59,12 @@
 | ------------- |:-------------:| -----|
 | userOneId      | integer | not null |
 | userTwoId      | integer | not null |
-* Many to many relationship with runners
+## 
+
+## `pending_friends`
+
+| column name       | datatype           | details  |
+| ------------- |:-------------:| -----|
+| requesterId      | integer | not null |
+| acceptorId      | integer | not null |
 ## 
